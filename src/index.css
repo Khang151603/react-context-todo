@@ -1,0 +1,57 @@
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+#root {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.app-shell {
+  width: min(100%, 760px);
+}
+
+.todo-form,
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo-form .ant-input,
+.search-form .ant-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-list {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo-title {
+  flex: 1;
+}
+
+.list-footer {
+  display: flex;
+  justify-content: flex-end;
+}
